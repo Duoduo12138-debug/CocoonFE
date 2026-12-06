@@ -34,6 +34,9 @@ jobs:
           python cn_patches/patch_cocoon.py decoded_apk
 
       - name: Rebuild APK
+        env:
+          _JAVA_OPTIONS: "-Xmx4g"
+          JAVA_OPTS: "-Xmx4g"
         run: apktool b decoded_apk -o unsigned_patched.apk
 
       - name: Sign APK

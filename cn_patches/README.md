@@ -136,3 +136,5 @@ const-string v7, "open_ime_settings"
 - `tf/q1` 的 `Keyboard` 标题/描述是英文；中文需要第二阶段资源化。
 - `SearchBridge` 旧 UI 符号是死代码（见上），不是运行期路径。
 - 需要目标树具备 `AndroidManifest.xml`、`apktool.yml`、`res/`；仅有 smali 的“半解码树”不能直接回编译。
+
+<!-- CI rebuild heap verification: 2026-12-06 -->
