@@ -138,3 +138,5 @@ const-string v7, "open_ime_settings"
 - 需要目标树具备 `AndroidManifest.xml`、`apktool.yml`、`res/`；仅有 smali 的“半解码树”不能直接回编译。
 
 <!-- CI rebuild heap verification: 2026-12-06 -->
+
+<!-- CI apktool 3.0.3 verification -->

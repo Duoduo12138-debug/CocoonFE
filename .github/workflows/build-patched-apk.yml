@@ -24,6 +24,16 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y apktool apksigner
 
+      - name: Pin apktool 3.0.3
+        run: |
+          wget -q -O /tmp/apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar
+          sudo tee /usr/local/bin/apktool >/dev/null <<'EOF'
+          #!/bin/sh
+          exec java -Xmx4g -jar /tmp/apktool.jar "$@"
+          EOF
+          sudo chmod +x /usr/local/bin/apktool
+          apktool --version
+
       - name: Download Official Base APK
         run: |
           wget -O base.apk "https://github.com/KansoMirai/CocoonFE/releases/download/beta-3.11/cocon-311.apk"
