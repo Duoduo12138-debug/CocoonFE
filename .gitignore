@@ -2,3 +2,10 @@
 __pycache__/
 dist/
 published/
+keystore_base64.txt
+*.keystore
+patch-cocoon/test-fixture/
+patch-cocoon/test-official*/
+patch-cocoon/*.apk
+patch-cocoon/*.log
+*.idsig

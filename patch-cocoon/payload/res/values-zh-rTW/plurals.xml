@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 20 条复数的繁体中文译文（简繁转换） -->
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">快進 %d 秒</item>
+        <item quantity="other">快進 %d 秒</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">快退 %d 秒</item>
+        <item quantity="other">快退 %d 秒</item>
+    </plurals>
+    <plurals name="grid_layout_rows">
+        <item quantity="one">%d 行</item>
+        <item quantity="other">%d 行</item>
+    </plurals>
+    <plurals name="grid_settings_incompatible_widget_summary">
+        <item quantity="one">%1$d 個 %2$s 小組件</item>
+        <item quantity="other">%1$d 個 %2$s 小組件</item>
+    </plurals>
+    <plurals name="jingle_repos_dialog_clear_body">
+        <item quantity="one">這將移除 %d 款遊戲的鈴聲，並刪除由 Cocoon 管理的音訊檔案。</item>
+        <item quantity="other">這將移除 %d 款遊戲的鈴聲，並刪除由 Cocoon 管理的音訊檔案。</item>
+    </plurals>
+    <plurals name="jingle_repos_platform_defaults_count">
+        <item quantity="one">%d 個平臺</item>
+        <item quantity="other">%d 個平臺</item>
+    </plurals>
+    <plurals name="jingle_repos_toast_cleared">
+        <item quantity="one">已清除 %d 款遊戲的鈴聲</item>
+        <item quantity="other">已清除 %d 款遊戲的鈴聲</item>
+    </plurals>
+    <plurals name="library_discovery_aggregate_games_title">
+        <item quantity="one">發現 %1$d 款新遊戲</item>
+        <item quantity="other">發現 %1$d 款新遊戲</item>
+    </plurals>
+    <plurals name="library_discovery_aggregate_platforms_title">
+        <item quantity="one">發現 %1$d 個平臺</item>
+        <item quantity="other">發現 %1$d 個平臺</item>
+    </plurals>
+    <plurals name="library_discovery_new_games_title">
+        <item quantity="one">發現 %1$d 款新的 %2$s 遊戲</item>
+        <item quantity="other">發現 %1$d 款新的 %2$s 遊戲</item>
+    </plurals>
+    <plurals name="library_discovery_review_games">
+        <item quantity="one">%1$d 款新遊戲</item>
+        <item quantity="other">%1$d 款新遊戲</item>
+    </plurals>
+    <plurals name="library_discovery_review_platform_folders">
+        <item quantity="one">新平臺</item>
+        <item quantity="other">%1$d 個新平臺資料夾</item>
+    </plurals>
+    <plurals name="log_transfer_sessions">
+        <item quantity="one">%d 個會話</item>
+        <item quantity="other">%d 個會話</item>
+    </plurals>
+    <plurals name="random_smart_folder_game_count">
+        <item quantity="one">%1$d 款遊戲</item>
+        <item quantity="other">%1$d 款遊戲</item>
+    </plurals>
+    <plurals name="restore_sections_failed">
+        <item quantity="one">部分未恢復</item>
+        <item quantity="other">部分未恢復</item>
+    </plurals>
+    <plurals name="restore_sections_restored">
+        <item quantity="one">部分已恢復</item>
+        <item quantity="other">部分已恢復</item>
+    </plurals>
+    <plurals name="scrape_value_media_type_count">
+        <item quantity="one">%d 種類型</item>
+        <item quantity="other">%d 種類型</item>
+    </plurals>
+    <plurals name="scrape_value_metadata_type_count">
+        <item quantity="one">%d 種類型</item>
+        <item quantity="other">%d 種類型</item>
+    </plurals>
+    <plurals name="scrape_value_platform_count">
+        <item quantity="one">%d 個平臺</item>
+        <item quantity="other">%d 個平臺</item>
+    </plurals>
+    <plurals name="scrape_value_targeted_games">
+        <item quantity="one">%d 款遊戲</item>
+        <item quantity="other">%d 款遊戲</item>
+    </plurals>
+</resources>

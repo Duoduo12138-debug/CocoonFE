@@ -1,0 +1,47 @@
+file,symbol,kind,line,disposition,replacement
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,IDLE_TIMEOUT,field,7,delete,PinyinCandidateStore.clear()
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,KEYBOARD_TOP_RATIO,field,9,delete,无（不再计算 Popup 位置）
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,box,field,11,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,context,field,19,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,handler,field,23,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,host,field,25,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,label,field,29,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,lastAlive,field,31,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,mode,field,39,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,popup,field,41,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,row,field,45,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,watchdog,field,53,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,card(F),method,521,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,ensureShown(),method,775,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,keepAlive(),method,1051,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,show(),method,1548,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,hide(),method,807,rewrite,PinyinCandidateStore.clear() + 清 buffer/words/index/selecting
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,render(),method,1302,rewrite,PinyinCandidateStore.publish(words,index,selecting)
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,attach(Object,Z),method,242,rewrite,删除 ensureShown()/keepAlive() 调用
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,input(...),method,851,rewrite,删除 keepAlive()/ensureShown() 调用
+smali_classes7/local/cocoon/pinyin/SearchBridge.smali,key(I),method,1088,rewrite,删除 keepAlive() 调用
+smali_classes7/local/cocoon/pinyin/SearchBridge$1.smali,watchdog runnable,class,1,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge$2.smali,ensureShown post,class,1,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge$6.smali,旧中英按钮,class,1,delete,无
+smali_classes7/local/cocoon/pinyin/SearchBridge$7.smali,旧R1选词按钮,class,1,delete,无
+smali_classes7/local/cocoon/pinyin/PinyinBridge$Session.smali,mode,field,44,delete,无
+smali_classes7/local/cocoon/pinyin/PinyinBridge$Session.smali,overlayManager,field,46,delete,无
+smali_classes7/local/cocoon/pinyin/PinyinBridge$Session.smali,placeholder,field,48,delete,无
+smali_classes7/local/cocoon/pinyin/PinyinBridge$Session.smali,preview,field,50,delete,无
+smali_classes7/local/cocoon/pinyin/PinyinBridge$Session.smali,root,field,52,delete,无
+smali_classes7/local/cocoon/pinyin/PinyinBridge$Session.smali,row,field,54,delete,无
+smali_classes7/local/cocoon/pinyin/PinyinBridge.smali,render(InputMethodService),method,1285,rewrite,PinyinCandidateStore.publish(choices,index,selecting)
+smali_classes7/local/cocoon/pinyin/PinyinBridge.smali,wrap(InputMethodService,View),method,2391,rewrite,return p1（直接返回 ComposeView）
+smali_classes7/local/cocoon/pinyin/PinyinBridge.smali,override(InputMethodService,String),method,1210,rewrite,commit(word) 而不是 openCandidates()
+smali_classes7/local/cocoon/pinyin/PinyinBridge.smali,destroy(InputMethodService),method,577,rewrite,删除 root/overlayManager 分支
+smali_classes7/local/cocoon/pinyin/PinyinBridge.smali,resume(InputMethodService),method,1633,rewrite,删除 root/overlayManager 分支
+smali_classes7/local/cocoon/pinyin/PinyinBridge.smali,reset(InputMethodService),method,1564,rewrite,删除 root 可见性分支；保留 choices=emptyList()+render()
+smali_classes4/eg/a.smali,m 读取,instruction,804,rewrite,改读 PinyinCandidateStore.candidates
+smali/w8/g.smali,remember 候选状态,instruction,12663,rewrite,改用 PinyinCandidateStore.candidates
+smali_classes4/rip/moth/cocoonshell/ui/keyboard/CocoonInputMethodService.smali,onFinishInput(),method,2756,keep,已有 PinyinBridge.reset + SearchBridge.hide
+smali_classes4/rip/moth/cocoonshell/ui/keyboard/CocoonInputMethodService.smali,onFinishInputView(Z),method,2807,keep,已有 PinyinBridge.reset + SearchBridge.hide
+smali_classes3/qb/z.smali,b(List,...),method,7337,keep,官方 LazyRow，不改
+smali_classes3/qb/z.smali,l(...),method,13679,keep,官方键盘布局，不改
+smali_classes4/eg/a.smali,qb/z.l 调用,instruction,1072,keep,参数位置不变
+smali/w8/g.smali,qb/z.l 调用,instruction,13620,keep,参数位置不变
+

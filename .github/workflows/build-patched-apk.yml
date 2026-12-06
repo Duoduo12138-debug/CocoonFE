@@ -1,0 +1,52 @@
+name: Build Patched CocoonFE APK
+
+on:
+  workflow_dispatch: 
+  push:
+    paths:
+      - 'cn_patches/**' 
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Your Patch Repo
+        uses: actions/checkout@v4
+        
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Install apktool & apksigner
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y apktool apksigner
+
+      - name: Download Official Base APK
+        run: |
+          wget -O base.apk "https://github.com/KansoMirai/CocoonFE/releases/download/beta-3.11/cocon-311.apk"
+          apktool d base.apk -o decoded_apk
+
+      - name: Run Patch Injection Script
+        run: |
+          python cn_patches/patch_cocoon.py decoded_apk
+
+      - name: Rebuild APK
+        run: apktool b decoded_apk -o unsigned_patched.apk
+
+      - name: Sign APK
+        env:
+          KEYSTORE: ${{ secrets.KEYSTORE_BASE64 }}
+          ALIAS: ${{ secrets.KEY_ALIAS }}
+          PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          echo $KEYSTORE | base64 --decode > cocoon.keystore
+          apksigner sign --ks cocoon.keystore --ks-key-alias $ALIAS --ks-pass pass:$PASSWORD --key-pass pass:$PASSWORD --out Cocoon-3.11-CH-Pinyin.apk unsigned_patched.apk
+
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Cocoon-Patched-APK
+          path: Cocoon-3.11-CH-Pinyin.apk

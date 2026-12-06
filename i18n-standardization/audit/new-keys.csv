@@ -1,0 +1,115 @@
+﻿key,english,zh-rCN,zh-rTW
+patch_settings_enhanced_device_access,Enhanced device access,增强设备访问,增強設備訪問
+patch_settings_enhanced_device_access_description,"Resume running games without relaunching, and optionally close the previous background player in Auto mode.",无需重启即可恢复正在运行的游戏，可选在自动模式下关闭先前后台运行的播放器。,無需重啟即可恢復正在運行的遊戲，可選在自動模式下關閉先前後臺運行的播放器。
+patch_settings_enhanced_device_access_summary,Experimental player resume and closing controls,实验性播放器恢复与关闭控制,實驗性播放器恢復與關閉控制
+patch_settings_export_session_log,Export session log,导出会话日志,導出會話日誌
+patch_settings_export_session_log_description,Save tracking diagnostics to your Cocoon data folder,将跟踪诊断保存到 Cocoon 数据文件夹,將跟蹤診斷儲存到 Cocoon 數據資料夾
+patch_settings_put_dock_on_top,Put dock on top,将 Dock 置顶,將 Dock 置頂
+patch_settings_search_settings,Search settings...,搜索设置…,搜尋設定…
+patch_settings_action_cannot_be_undone,This action cannot be undone,此操作无法撤销,此操作無法撤銷
+patch_settings_hold_to_reset,HOLD TO RESET,长按以重置,長按以重置
+patch_onboarding_pause_music_failed,Failed to pause music,暂停音乐失败,暫停音樂失敗
+patch_pods_silk_title,Silk,主题商店,主題商店
+patch_pods_silk_description,Looking to spruce up how Cocoon looks? Silk is the official Cocoon theme store! Browse hundreds of assets and themes. There’s something for everyone!,想让 Cocoon 换个样子？Silk 是 Cocoon 官方主题商店！数百款素材与主题，总有一款适合你！,想讓 Cocoon 換個樣子？Silk 是 Cocoon 官方主題商店！數百款素材與主題，總有一款適合你！
+patch_pods_flutter_title,Flutter,手柄键盘,手柄鍵盤
+patch_pods_flutter_description,"Flutter is a controller friendly keyboard and input enhancer! No more having to reach with your fingers and peck at keys, just use your controller to type. Need mouse input to access menus or play certain games? Flutter has you covered with its built-in trackpad and trackball mode!",Flutter 是专为手柄打造的键盘与输入增强工具！不必再伸手戳按键，用手柄就能打字。想用鼠标操作菜单或玩某些游戏？Flutter 内置触控板与轨迹球模式，帮你轻松搞定！,Flutter 是專為手柄打造的鍵盤與輸入增強工具！不必再伸手戳按鍵，用手柄就能打字。想用滑鼠操作菜單或玩某些遊戲？Flutter 內置觸控板與軌跡球模式，幫你輕鬆搞定！
+patch_pods_leaflet_title,Leaflet,传单,傳單
+patch_pods_leaflet_description,Coming soon.,即将推出。,即將推出。
+patch_pods_log_title,Log,游玩记录,遊玩記錄
+patch_pods_log_description,"Check your game's total playtime, launch counts, software ranking for every app and game on your device!",查看每款应用和游戏的总游玩时长、启动次数与软件排行！,查看每款應用和遊戲的總遊玩時長、啟動次數與軟體排行！
+patch_pods_picnic_title,Picnic,游戏截图,遊戲截圖
+patch_pods_picnic_description,"Keep memories of your games with Picnic! Simply take a screenshot using the hotkey (usually volume down + power button), and Picnic will organize your screenshots per game! Mark them up and decorate using the built-in image editor and share with friends!",用 Picnic 留住游戏回忆！按热键（通常是音量减 + 电源键）截图，Picnic 会按游戏自动整理；还能用内置图片编辑器涂鸦装饰并分享给朋友！,用 Picnic 留住遊戲回憶！按熱鍵（通常是音量減 + 電源鍵）截圖，Picnic 會按遊戲自動整理；還能用內置圖片編輯器塗鴉裝飾並分享給朋友！
+patch_pods_settings_title,Settings,设置,設定
+patch_pods_settings_description,"Make personalization tweaks and adjust other Cocoon settings! Make your homescreen paginated, reset your theme, backup your configuration, and more!",个性化调整以及 Cocoon 的其他设置！主屏分页、重置主题、备份配置等等！,個性化調整以及 Cocoon 的其他設定！主屏分頁、重置主題、備份配置等等！
+patch_settings_title_export_data,Export Data,导出数据,導出數據
+patch_settings_title_restricted_settings,Restricted settings,受限设置,受限設定
+patch_settings_title_restore_layout,Restore Layout,恢复布局,恢復布局
+patch_settings_empty_no_results,No results found,未找到结果,未找到結果
+patch_glass_option_blur,Blur,模糊,模糊
+patch_glass_option_refraction,Refraction,折射,折射
+patch_glass_option_tint,Tint,着色,著色
+patch_glass_option_rim_highlight,Rim highlight,边缘高光,邊緣高光
+patch_glass_option_rim_highlight_description,Bright edge along the glass,玻璃边缘的明亮描边,玻璃邊緣的明亮描邊
+patch_glass_option_rim_strength,Rim strength,边缘强度,邊緣強度
+patch_glass_option_game_tiles,Glass on game tiles,游戏卡片玻璃效果,遊戲卡片玻璃效果
+patch_glass_option_game_tiles_description,Heavier on the GPU. Turn off if scrolling stutters,对 GPU 负担较重。滚动卡顿时请关闭。,對 GPU 負擔較重。滾動卡頓時請關閉。
+patch_settings_glass_requires_android_13,Glass needs Android 13+,玻璃效果需要 Android 13 及以上,玻璃效果需要 Android 13 及以上
+patch_settings_export_log_no_folder,Couldn't export. Set a Cocoon data folder first,无法导出。请先设置 Cocoon 数据文件夹,無法導出。請先設定 Cocoon 數據資料夾
+patch_settings_export_log_saved,Saved %1$s to your Cocoon data folder,已保存 %1$s 到你的 Cocoon 数据文件夹,已儲存 %1$s 到你的 Cocoon 數據資料夾
+patch_settings_import_failed,Import failed,导入失败,導入失敗
+patch_audio_settings_password,Password,密码,密碼
+patch_audio_settings_reset_to_default,Reset to default,恢复默认,恢復預設
+patch_audio_settings_save_debug_log,Save audio debug log,保存音频调试日志,儲存音訊偵錯日誌
+patch_audio_settings_save_debug_log_description,Writes BGM diagnostics to your Cocoon data folder,将背景音乐诊断信息写入你的 Cocoon 数据文件夹,將背景音樂診斷資訊寫入你的 Cocoon 數據資料夾
+patch_audio_time_slot_morning,Morning,早晨,早晨
+patch_audio_time_slot_afternoon,Afternoon,下午,下午
+patch_audio_time_slot_evening,Evening,傍晚,傍晚
+patch_audio_time_slot_night,Night,夜晚,夜晚
+patch_audio_settings_add_background_music,Add new background music,添加背景音乐,添加背景音樂
+patch_audio_settings_add_time_slot,Add new time slot,添加时间段,添加時間段
+patch_theme_store_preparing_download,Preparing download,正在准备下载,正在準備下載
+patch_theme_store_search_assets_placeholder,Type to search assets,输入以搜索素材,輸入以搜尋素材
+patch_theme_store_search_themes_placeholder,Type to search themes,输入以搜索主题,輸入以搜尋主題
+patch_theme_store_downloading_theme,Downloading theme,正在下载主题,正在下載主題
+patch_theme_store_extracting_theme,Extracting theme,正在解压主题,正在解壓主題
+patch_theme_store_downloading_linked_assets,Downloading linked assets,正在下载关联素材,正在下載關聯素材
+patch_theme_store_finishing_install,Finishing install,正在完成安装,正在完成安裝
+patch_theme_store_no_assets_match_filters,No assets match your filters,没有符合筛选条件的素材,沒有符合篩選條件的素材
+patch_theme_store_no_assets_in_category,No assets in this category,此分类下没有素材,此分類下沒有素材
+patch_theme_store_download_theme_failed,Failed to download theme,主题下载失败,主題下載失敗
+patch_theme_store_install_theme_error,Error installing theme,主题安装出错,主題安裝出錯
+patch_theme_store_linked_assets_failed_prefix,These linked assets could not be installed: ,以下关联素材未能安装：,以下關聯素材未能安裝：
+patch_theme_store_existing_theme_unchanged,Your existing theme was left unchanged. Check your connection and try again.,你现有的主题未作更改。请检查网络连接后重试。,你現有的主題未作更改。請檢查網路連接後重試。
+patch_scrape_media_box_art,Box Art,盒装封面,盒裝封面
+patch_scrape_media_time_to_beat,Time to Beat,通关时长,通關時長
+patch_game_edit_change_name_rescrape,Change Name & Rescrape,更改名称并重新刮削,更改名稱並重新刮削
+patch_scrape_preparing,Preparing scrape,正在准备刮削,正在準備刮削
+patch_scrape_search_term_blank,Search term cannot be blank,搜索词不能为空,搜尋詞不能為空
+patch_game_stats_achievements_done,Achievements done,已完成成就,已完成成就
+patch_game_stats_play_frequency,Play frequency,游玩频率,遊玩頻率
+patch_picnic_highlight_on_this_day,On this day,往年今日,往年今日
+patch_picnic_highlight_recent,Recent highlights,近期亮点,近期亮點
+patch_picnic_highlight_high_achiever,High achiever,成就达人,成就達人
+patch_picnic_highlight_favourite_game,Favourite game,最爱的游戏,最愛的遊戲
+patch_picnic_highlight_favourite_shot,Favourite shot,最爱的截图,最愛的截圖
+patch_picnic_highlight_achievement_unlocked_one,1 achievement unlocked,解锁 1 个成就,解鎖 1 個成就
+patch_picnic_highlight_achievements_unlocked_many,%1$d achievements unlocked,解锁 %1$d 个成就,解鎖 %1$d 個成就
+patch_artwork_type_title_screens,Title Screens,标题画面,標題畫面
+patch_artwork_type_3d_boxes,3D Boxes,3D 盒装封面,3D 盒裝封面
+patch_artwork_type_back_covers,Back Covers,封底,封底
+patch_artwork_type_mix_images,Mix Images,混合图片,混合圖片
+patch_artwork_type_physical_media,Physical Media,实体介质,實體介質
+patch_picnic_session_info_in_log,View session info in Log,在日志中查看会话信息,在日誌中查看會話資訊
+patch_picnic_pen_color,Pen color,画笔颜色,畫筆顏色
+patch_picnic_shape_color,Shape color,形状颜色,形狀顏色
+patch_picnic_no_screenshot_selected,No screenshot selected,未选择截图,未選擇截圖
+patch_picnic_no_screenshots_to_share,No screenshots to share,没有可分享的截图,沒有可分享的截圖
+patch_picnic_share_screenshot_failed,Could not share screenshot,无法分享截图,無法分享截圖
+patch_picnic_share_edited_screenshot_failed,Could not share edited screenshot,无法分享编辑后的截图,無法分享編輯後的截圖
+patch_backup_rom_sources_need_access,ROM Sources Need Access,ROM 来源需要授权,ROM 來源需要授權
+patch_backup_rom_sources_readd_folders,"Re-add the affected folders in Library settings, then retry the backup restore.",请在游戏库设置中重新添加受影响的文件夹，然后重试恢复备份。,請在遊戲庫設定中重新添加受影響的資料夾，然後重試恢復備份。
+patch_theme_export_success,Theme exported successfully,主题导出成功,主題導出成功
+patch_backup_create_failed,"Cocoon couldn't create the backup. Check your Cocoon data folder, then try again.",Cocoon 无法创建备份。请检查你的 Cocoon 数据文件夹后重试。,Cocoon 無法創建備份。請檢查你的 Cocoon 數據資料夾後重試。
+patch_backup_add_category_failed,"Cocoon couldn't add %1$s to the backup. Check your Cocoon data folder, then try again.",Cocoon 无法将 %1$s 添加到备份。请检查你的 Cocoon 数据文件夹后重试。,Cocoon 無法將 %1$s 添加到備份。請檢查你的 Cocoon 數據資料夾後重試。
+patch_backup_write_category_failed,"Cocoon couldn't write %1$s to your data folder. Check free space and folder access, then try again.",Cocoon 无法将 %1$s 写入你的数据文件夹。请检查可用空间和文件夹权限后重试。,Cocoon 無法將 %1$s 寫入你的數據資料夾。請檢查可用空間和資料夾權限後重試。
+patch_backup_category_changed_during_backup,"%1$s changed while Cocoon was backing it up. Close any running game or settings screen using it, then try again.",%1$s 在备份过程中发生了变化。请关闭正在使用它的游戏或设置页面后重试。,%1$s 在備份過程中發生了變化。請關閉正在使用它的遊戲或設定頁面後重試。
+patch_backup_restore_failed,Cocoon couldn't restore this backup. Try again or choose another backup.,Cocoon 无法还原此备份。请重试或选择其他备份。,Cocoon 無法還原此備份。請重試或選擇其他備份。
+patch_backup_too_large,This backup is larger than this version of Cocoon supports.,此备份超出了当前 Cocoon 版本支持的大小。,此備份超出了當前 Cocoon 版本支援的大小。
+patch_backup_restore_unsafe,"Cocoon couldn't safely finish the restore. Check free space and access to your Cocoon data folder, then try again.",Cocoon 无法安全完成还原。请检查可用空间和对 Cocoon 数据文件夹的访问权限后重试。,Cocoon 無法安全完成還原。請檢查可用空間和對 Cocoon 數據資料夾的訪問權限後重試。
+patch_backup_changed_during_restore,The backup changed while Cocoon was restoring it. Try the restore again.,备份在还原过程中发生了变化。请重新尝试还原。,備份在還原過程中發生了變化。請重新嘗試還原。
+patch_backup_restore_in_progress,"Cocoon is still finishing an earlier restore. Restart Cocoon, then try again.",Cocoon 仍在完成先前的还原。请重启 Cocoon 后重试。,Cocoon 仍在完成先前的還原。請重啟 Cocoon 後重試。
+patch_backup_damaged_or_unsupported,This backup is damaged or isn't supported by this version of Cocoon. Choose another backup.,此备份已损坏，或不受当前 Cocoon 版本支持。请选择其他备份。,此備份已損壞，或不受當前 Cocoon 版本支援。請選擇其他備份。
+patch_backup_incomplete_or_missing,This backup is incomplete or its files are missing. Choose another backup.,此备份不完整或文件缺失。请选择其他备份。,此備份不完整或檔案缺失。請選擇其他備份。
+patch_backup_unreadable,"Cocoon can't read this backup. Re-select your Cocoon data folder, then try again.",Cocoon 无法读取此备份。请重新选择 Cocoon 数据文件夹后重试。,Cocoon 無法讀取此備份。請重新選擇 Cocoon 數據資料夾後重試。
+patch_backup_session_save_failed,"Cocoon couldn't finish saving the active game session. Close any running game, then try restoring again.",Cocoon 无法完成保存当前游戏会话。请关闭正在运行的游戏后重试还原。,Cocoon 無法完成儲存當前遊戲會話。請關閉正在運行的遊戲後重試還原。
+patch_backup_restore_category_failed,Cocoon couldn't restore %1$s. That part of the backup was skipped; try again or choose another backup.,Cocoon 无法还原 %1$s。该部分备份已跳过；请重试或选择其他备份。,Cocoon 無法還原 %1$s。該部分備份已跳過；請重試或選擇其他備份。
+patch_backup_too_much_category_data,This backup contains more %1$s data than this version of Cocoon supports.,此备份包含的 %1$s 数据超出了当前 Cocoon 版本支持的范围。,此備份包含的 %1$s 數據超出了當前 Cocoon 版本支援的範圍。
+patch_backup_save_category_failed,"Cocoon couldn't safely save %1$s. Check free space and access to your Cocoon data folder, then try again.",Cocoon 无法安全保存 %1$s。请检查可用空间和对 Cocoon 数据文件夹的访问权限后重试。,Cocoon 無法安全儲存 %1$s。請檢查可用空間和對 Cocoon 數據資料夾的訪問權限後重試。
+patch_backup_changed_restore_kept_newer,"%1$s changed while the restore was running, so Cocoon kept the newer data. Try restoring it again.",%1$s 在还原过程中发生了变化，Cocoon 已保留较新的数据。请重新尝试还原它。,%1$s 在還原過程中發生了變化，Cocoon 已保留較新的數據。請重新嘗試還原它。
+patch_backup_restore_in_progress_category,"Cocoon is still finishing an earlier %1$s restore. Restart Cocoon, then try again.",Cocoon 仍在完成先前的 %1$s 还原。请重启 Cocoon 后重试。,Cocoon 仍在完成先前的 %1$s 還原。請重啟 Cocoon 後重試。
+patch_backup_category_data_damaged,%1$s data is damaged or isn't supported by this version of Cocoon. Choose another backup.,%1$s 数据已损坏，或不受当前 Cocoon 版本支持。请选择其他备份。,%1$s 數據已損壞，或不受當前 Cocoon 版本支援。請選擇其他備份。
+patch_backup_no_usable_category_data,This backup doesn't contain usable %1$s data. Choose another backup.,此备份不包含可用的 %1$s 数据。请选择其他备份。,此備份不包含可用的 %1$s 數據。請選擇其他備份。
+patch_backup_read_category_files_failed,"Cocoon can't read the %1$s files. Re-select your Cocoon data folder, then try again.",Cocoon 无法读取 %1$s 文件。请重新选择 Cocoon 数据文件夹后重试。,Cocoon 無法讀取 %1$s 檔案。請重新選擇 Cocoon 數據資料夾後重試。
+patch_backup_session_save_failed_play_history,"Cocoon couldn't finish saving the active game session. Close any running game, then try restoring Play History again.",Cocoon 无法完成保存当前游戏会话。请关闭正在运行的游戏后重新尝试还原游玩记录。,Cocoon 無法完成儲存當前遊戲會話。請關閉正在運行的遊戲後重新嘗試還原遊玩記錄。
+patch_backup_more_data_than_format,There is more %1$s data than this backup format supports.,%1$s 数据超出了此备份格式支持的范围。,%1$s 數據超出了此備份格式支援的範圍。
+patch_backup_rom_sources_reconnect_count,%1$d restored ROM source folder(s) still need to be reconnected.,已恢复的 %1$d 个 ROM 来源文件夹仍需重新连接。,已恢復的 %1$d 個 ROM 來源資料夾仍需重新連接。
